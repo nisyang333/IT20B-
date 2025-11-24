@@ -71,5 +71,5 @@ for(i=0-1;i<arr.lenght;i++){
     console.log(output);
     }
 arrayTraverse(arr1);
-arrayTraverse(arr1);
+arrayTraverse(arr2);
 arrayTraverse(arr3);
