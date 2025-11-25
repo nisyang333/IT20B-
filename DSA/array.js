@@ -62,6 +62,8 @@ class Array{
                 console.log("Invalid Index");
                 return;
             }
+
+        
  //After Condition
         this.data[index] = element;
         }
@@ -78,7 +80,7 @@ class Array{
         console.log(element + "is not found");
         return -1;
     }
-    
+
 
 arr1 = new Array([4,2,23]);
 
