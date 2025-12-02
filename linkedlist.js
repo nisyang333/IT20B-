@@ -11,7 +11,7 @@ class Linkedlist{
     constructor(){
         this.head =null;
     }
-insert_at_beginning(){
+insert_at_beginning(element){
     const_node = new Node(element);
     this.head=-this.head;
     this.head = node;
@@ -28,9 +28,24 @@ traverse(){
     return output;
 }
 
+insert_at_end(element){
+    const node = new Node(element);
+
+    if(!this.head){
+        this.head = node;
+        return;
+    }
+    let current = this.head;
+
+    while(current.next){
+        current = current
+    }
+    current.next = node;
+}
+
 }
 let list1 = new Linkedlist();
-list1.insert_at_beginning(4);
-list1.insert_at_beginning(4);
-list1.insert_at_beginning(4);
+list1.insert_at_end(4);
+list1.insert_at_end(2);
+list1.insert_at_end(3);
 console.log(list1.traverse());
