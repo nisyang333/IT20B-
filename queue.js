@@ -26,11 +26,21 @@ class Queue {
     }
     front(){
         //Correction statewment
-        if(this.is-this.is_empty()) return null;
+        if(this.is_empty()) return null;
         return this.data[this.frontIndex];
     }
     size(){
-        return this.rearIndex - this.frontIndex;
+        return this.rearIndex - this.frontIndex +1;
+    }
+    dequeue(){
+        //corretion statement
+        if(this.is_empty()) return null;
+
+        const value = this.data[this.frontIndex];
+        delete this.data[this.frontIndex];
+        this.frontIndex++;
+        return value;
+        
     }
 }
 let queue1 = new Queue();
@@ -41,7 +51,6 @@ queue1.enqueue(2);
 console.log("The current queue size is:" + queue1.size());
 queue1.enqueue(3);
 console.log("The current queue size is:" + queue1.size());
-console.log(queue1.is_empty());
-console.log(queue1.front());
-console.log("The current queue size is:" + queue1.size());
-
+console.log( queue1.dequeue()+"this has been dequeued, the new front is:" + queue1.size);
+console.log( queue1.dequeue()+"this has been dequeued, the new front is:" + queue1.size);
+console.log(traverse);
